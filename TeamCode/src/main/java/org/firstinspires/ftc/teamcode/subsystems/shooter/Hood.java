@@ -8,8 +8,8 @@ import com.qualcomm.robotcore.util.Range;
 @Configurable
 public class Hood {
     private final Servo hood;
-    public static final double MIN_POSITION = 0.5, MAX_POSITION = 0.5;
-    private static final double HOME_POSITION = 0.0;
+    public static double MIN_POSITION = 0.5, MAX_POSITION = 0.5;
+    public static double HOME_POSITION = 0.0;
 
     public Hood(HardwareMap hardwareMap) {
         hood = hardwareMap.get(Servo.class, "hood");

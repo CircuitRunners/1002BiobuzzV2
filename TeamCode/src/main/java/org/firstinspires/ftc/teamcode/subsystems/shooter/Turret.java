@@ -61,7 +61,7 @@ public class Turret {
         throw new IllegalStateException("Turret: no valid OctoQuad data");
     }
 
-    private boolean readEncoder() {
+    public boolean readEncoder() {
         octoquad.readAllEncoderData(data);
         if (!data.isDataValid()) return false;
         angleDeg = seedDeg + (data.positions[CHANNEL] - seedTicks) * 360.0 / TICKS_PER_REV;
